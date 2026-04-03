@@ -1,0 +1,10 @@
+{
+  "appName": "Smart Recycling App",
+  "supportedLanguages": ["en", "ru", "kk"],
+  "defaultCity": "Almaty",
+  "materials": ["plastic", "paper", "glass", "metal"],
+  "premium": {
+    "enabled": true,
+    "features": ["advanced_ai_detection", "analytics"]
+  }
+}

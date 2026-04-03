@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020244576987",
+    "project_id": "smart-recycling-app-2b806",
+    "storage_bucket": "smart-recycling-app-2b806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020244576987:android:15b9e8dee66284e7319afe",
+        "android_client_info": {
+          "package_name": "com.example.smart_recycling_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL8g08hrT29AL0BTcigbg1Cw2laPaVZRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

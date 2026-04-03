@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1026216064749",
+    "project_id": "smart-recycling-app-aca93",
+    "storage_bucket": "smart-recycling-app-aca93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026216064749:android:cefe0a4f5b70a900fa7ee4",
+        "android_client_info": {
+          "package_name": "com.example.smart_recycling_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1026216064749-trhdq3nv4b2cs93ag4bmbhfsrfvv9594.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_recycling_app",
+            "certificate_hash": "76c3cae9aed16d960beb6ac396e361c98a3a4bb4"
+          }
+        },
+        {
+          "client_id": "1026216064749-7u86ut8mvh136jf0rkcgihpl48nodiuv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNxY9HdJuFOynTNdaZ5R-BuI9v__VqLXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1026216064749-7u86ut8mvh136jf0rkcgihpl48nodiuv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
